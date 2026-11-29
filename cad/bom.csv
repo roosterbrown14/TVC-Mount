@@ -16,7 +16,7 @@ pushrod_A,tvc,1,"Steel (pins, rod, screws)",0.8,0.8,M2 × 31,2.0 x 2.0 x 33.0,cu
 pushrod_B,tvc,1,"Steel (pins, rod, screws)",0.8,0.8,M2 × 31,2.0 x 2.0 x 33.0,cut from M2 threaded rod,cut from M2 threaded rod,Servo B to motor mount
 servo_mount,tvc,1,"PETG, printed",27.03,27.03,"Ø64.7 × 39, 2 servo pockets",64.7 x 64.7 x 39.0,print,"print, top disc on the bed",Bonded in the tube above the gimbal
 body_tube,rocket,1,Kraft-paper tube BT-80,31.1,31.1,Ø65.0 / Ø66.0 × 420,66.0 x 66.0 x 420.0,buy,"buy: Estes BT-80, cut to 420",Airframe
-launch_lug,rocket,2,Kraft-paper tube BT-80,0.27,0.55,Ø6.6 / Ø7.3 × 50,7.3 x 7.3 x 50.0,buy,"buy: 1/4 in launch lug, cut to 50",2 off
+launch_lug,rocket,2,Kraft-paper tube BT-80,0.27,0.55,Ø6.6 / Ø7.3 × 50,7.3 x 7.3 x 50.0,buy,"buy: 6.4 mm launch lug (sold as 1/4 in), cut to 50",2 off
 avionics_sled,rocket,1,"PETG, printed",16.12,16.12,"62 × 108, 1.6 plate, 2 end rings, servo shelf",64.7 x 64.7 x 108.0,print,"print, on its edge",Electronics + deploy servo
 standoff_M2,rocket,4,"Steel (pins, rod, screws)",0.12,0.49,M2 × 3,3.5 x 3.2 x 3.0,buy,buy: M2 × 3 brass standoff,4 off
 perfboard,rocket,1,Electronics (bought boards),7.0,7.0,50 × 70,50.0 x 1.6 x 70.0,buy,"buy: 50 × 70 perfboard, 1.6","Carries Teensy, IMU, baro"
@@ -31,5 +31,5 @@ screw_eye_M4,rocket,2,"Steel (pins, rod, screws)",2.83,5.65,"M4, Ø12 eye",14.2 
 nut_M4,rocket,2,"Steel (pins, rod, screws)",0.75,1.5,M4,8.1 x 7.0 x 3.2,buy,buy: M4 nut,
 spring,rocket,1,Compression spring,3.0,3.0,Ø20 × 60 → 35,20.0 x 20.0 x 36.0,buy,"buy: compression spring Ø20 × 60 free, ~0.6 N/mm",Pushes the chute out
 pusher,rocket,1,"PETG, printed",4.55,4.55,Ø63.6 × 3,63.6 x 63.6 x 1.6,print,print,Piston between spring and chute
-parachute_pack,rocket,1,"Parachute, nylon (packed)",28.0,28.0,packed Ø54 × 66,54.0 x 54.0 x 64.4,buy,buy: 24 in (60 cm) ripstop-nylon parachute,With 1.5 m Kevlar shock cord
+parachute_pack,rocket,1,"Parachute, nylon (packed)",28.0,28.0,packed Ø54 × 66,54.0 x 54.0 x 64.4,buy,buy: 60 cm ripstop-nylon parachute (sold as 24 in),With 1.5 m Kevlar shock cord
 nose_cone,rocket,1,"PETG, printed",33.74,33.74,tangent ogive Ø66 × 130 + 35 shoulder,66.0 x 66.0 x 155.0,print,"print, base down, vase-like 1.3 wall",Held on by the deploy string

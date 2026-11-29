@@ -20,7 +20,7 @@ a parachute and its release) adds about 250–280 g, even with the lightest part
 | Realistic liftoff mass (prints at 60–80 % infill, plus wiring, glue and cord) | **≈ 410–430 g** |
 | Thrust-to-weight at **peak** thrust | **≈ 1.9** |
 | Thrust-to-weight at **average** thrust | **≈ 1.6** |
-| Speed leaving a 1.8 m (6 ft) rod, at average thrust | **≈ 5 m/s** |
+| Speed leaving a 1.8 m rod, at average thrust | **≈ 5 m/s (18 km/h)** |
 
 **Most clubs and range safety officers expect at least about 3:1 for a rocket leaving a rod or rail, and 5:1 is the
 usual rule of thumb.** This rocket is well below that. A rocket that slow off the rod is easily pushed by wind, and a
@@ -47,7 +47,7 @@ What you can do:
 - Tell the RSO that the rocket uses **active thrust-vector control, for keeping it vertical only**. Clubs set their own
   rules on actively stabilised rockets. Ask before you bring it.
 - Fly only where the field's ceiling (waiver) allows. A rough hand estimate, not a simulation: at a steady climb of
-  about 50 m/s for 20 s, the rocket could pass **800 m (2,600 ft)**. Check it in OpenRocket with your real mass before
+  about 50 m/s (180 km/h) for 20 s, the rocket could pass **800 m**. Check it in OpenRocket with your real mass before
   you fly.
 - Follow the NAR / Tripoli safety codes for the motor class you fly. Keep the minimum distance the RSO gives you.
 

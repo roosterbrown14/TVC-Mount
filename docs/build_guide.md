@@ -109,7 +109,7 @@ Cut the BT-80 tube to **420 mm**. From the **aft end**:
 ## 6. Recovery (items 29–34)
 
 1. Tie the Kevlar shock cord to the bulkhead's screw eye, and its other end to the nose cone's screw eye.
-2. Spring (31) on the bulkhead, pusher plate (32) on the spring, then the folded **24 in** parachute (33), with the
+2. Spring (31) on the bulkhead, pusher plate (32) on the spring, then the folded **60 cm** parachute (33), with the
    cord Z-folded beside it.
 3. **Release string.** Tie a loop of Kevlar thread to the nose's screw eye. It runs down through the pusher's centre
    hole, the spring and the bulkhead's string hole, and loops over the deploy servo's horn tip. Set its length so

@@ -523,7 +523,7 @@ PART_INFO = {  # name: (material, how to make, key dimensions, notes)
     "screw_M2x10": ("STEEL", "buy: ISO 4762 M2 × 10", "M2 × 10", "Clamp collar"),
     "nut_M2": ("STEEL", "buy: M2 nut", "M2, AF 4", "Clamp collar, horn studs"),
     "body_tube": ("KRAFT", "buy: Estes BT-80, cut to 420", "Ø65.0 / Ø66.0 × 420", "Airframe"),
-    "launch_lug": ("KRAFT", "buy: 1/4 in launch lug, cut to 50", "Ø6.6 / Ø7.3 × 50", "2 off"),
+    "launch_lug": ("KRAFT", "buy: 6.4 mm launch lug (sold as 1/4 in), cut to 50", "Ø6.6 / Ø7.3 × 50", "2 off"),
     "avionics_sled": ("PETG", "print, on its edge", "62 × 108, 1.6 plate, 2 end rings, servo shelf", "Electronics + deploy servo"),
     "perfboard": ("PCB", "buy: 50 × 70 perfboard, 1.6", "50 × 70", "Carries Teensy, IMU, baro"),
     "standoff_M2": ("STEEL", "buy: M2 × 3 brass standoff", "M2 × 3", "4 off"),
@@ -537,7 +537,7 @@ PART_INFO = {  # name: (material, how to make, key dimensions, notes)
     "nut_M4": ("STEEL", "buy: M4 nut", "M4", ""),
     "spring": ("SPRING", "buy: compression spring Ø20 × 60 free, ~0.6 N/mm", "Ø20 × 60 → 35", "Pushes the chute out"),
     "pusher": ("PETG", "print", "Ø63.6 × 3", "Piston between spring and chute"),
-    "parachute_pack": ("NYLON", "buy: 24 in (60 cm) ripstop-nylon parachute", "packed Ø54 × 66", "With 1.5 m Kevlar shock cord"),
+    "parachute_pack": ("NYLON", "buy: 60 cm ripstop-nylon parachute (sold as 24 in)", "packed Ø54 × 66", "With 1.5 m Kevlar shock cord"),
     "nose_cone": ("PETG", "print, base down, vase-like 1.3 wall", "tangent ogive Ø66 × 130 + 35 shoulder", "Held on by the deploy string"),
 }
 LABEL = {"motor_G8ST-P": "Motor G8ST-P", "motor_mount": "Motor mount (inner gimbal)", "clamp_collar": "Clamp collar",

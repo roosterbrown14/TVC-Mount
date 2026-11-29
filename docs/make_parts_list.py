@@ -11,22 +11,25 @@ PRINTED = [("motor_mount", "ASA / PETG-CF"), ("clamp_collar", "ASA / PETG-CF"), 
 rows = list(csv.DictReader(open(D / "parts_cost.csv")))
 grp = defaultdict(float)
 for x in rows:
-    grp[x["group"]] += float(x["price_usd"])
+    grp[x["group"]] += float(x["price_cad"])
 tot = sum(grp.values())
+skip = sum(float(x["price_cad"]) for x in rows if x["item"] in ("Charger", "ASA filament"))
+motor = float(next(x["price_cad"] for x in rows if x["item"] == "Motor"))
 L = ["# Parts list and total cost", "",
-     "Prices are typical US retail prices (late 2026) for the pack size shown. Shop around: they change, and many items",
+     "Prices are in **Canadian dollars**, converted from typical US retail prices (late 2026) at 1 USD ≈ 1.42 CAD",
+     "(mid-November 2026), for the pack size shown. Canadian store prices and shipping vary, so shop around; many items",
      "come cheaper in multi-packs you'll use again. The machine-readable list is [`parts_cost.csv`](parts_cost.csv). The",
      "CAD bill of materials, with every modelled part's mass and dimensions, is [`cad/bom.csv`](../cad/bom.csv).", "",
      "## What to buy", "",
-     "| Group | Item | What to buy | Used | Pack | Price (USD) | Notes |", "|---|---|---|---|---|---|---|"]
+     "| Group | Item | What to buy | Used | Pack | Price (CAD) | Notes |", "|---|---|---|---|---|---|---|"]
 for x in rows:
-    L.append(f"| {x['group']} | {x['item']} | {x['what to buy']} | {x['qty_used']} | {x['pack']} | {float(x['price_usd']):.2f} | {x['notes']} |")
-L += ["", "## Total cost", "", "| Group | Cost (USD) |", "|---|---|"]
+    L.append(f"| {x['group']} | {x['item']} | {x['what to buy']} | {x['qty_used']} | {x['pack']} | {float(x['price_cad']):.2f} | {x['notes']} |")
+L += ["", "## Total cost", "", "| Group | Cost (CAD) |", "|---|---|"]
 L += [f"| {k} | {v:.2f} |" for k, v in grp.items()]
 L += [f"| **Total** | **{tot:.2f}** |", "",
-      f"- **≈ ${tot:.0f} for everything**, including one G8ST-P motor, a LiPo charger and a spool each of PETG and ASA.",
-      f"- **≈ ${tot - 40:.0f}** if you already have a 2S charger and print the heat-side parts in PETG with the foil heat shield.",
-      "- **Each extra flight costs ≈ $43** for a new G8ST-P (it is single-use), plus a little Kevlar thread.",
+      f"- **≈ CA${tot:.0f} for everything**, including one G8ST-P motor, a LiPo charger and a spool each of PETG and ASA.",
+      f"- **≈ CA${tot - skip:.0f}** if you already have a 2S charger and print the heat-side parts in PETG with the foil heat shield.",
+      f"- **Each extra flight costs ≈ CA${motor:.0f}** for a new G8ST-P (it is single-use), plus a little Kevlar thread.",
       "- Not included: tools (soldering iron, drill bits, files), a launch controller, NAR or Tripoli membership and the",
       "  Level 1 certification ([safety.md](safety.md)). The motor comes with its igniter; check the box.", "",
       "## Printed parts (filament only)", "", "| Part | Material | Mass, solid | STL |", "|---|---|---|---|"]
@@ -37,4 +40,4 @@ for p, m in PRINTED:
     L.append(f"| {p} | {m} | {g:.1f} g | [`cad/stl/{p}.stl`](../cad/stl/{p}.stl) |")
 L += [f"| **Total** | | **{pm:.0f} g** (≈ {0.7 * pm:.0f} g as printed) | |", ""]
 (D / "parts_list.md").write_text("\n".join(L) + "\n")
-print(f"total ${tot:.2f}, printed {pm:.0f} g")
+print(f"total CA${tot:.2f}, printed {pm:.0f} g")

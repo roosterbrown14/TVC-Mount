@@ -182,7 +182,7 @@ def rocket_cutaway(placed, mass):
     H, W = img.shape[:2]
     calls = [("Nose cone, PETG, tangent ogive (0.9 mm wall)", (0, -15, 400)),
              ("M4 screw eye: nose end of the shock cord + release string", (0, 0, 298)),
-             ("Parachute 24 in + Kevlar shock cord", (0, 27, 250)),
+             ("Parachute 60 cm + Kevlar shock cord", (0, 27, 250)),
              ("Pusher plate", (31, 0, 224.6)), ("Spring pushes chute + nose off", (6, 9, 205)),
              ("Bulkhead + M4 screw eye (shock cord)", (10, 20, 187)),
              ("SG90 deploy servo: holds the nose string", (5, 14.5, 160)),

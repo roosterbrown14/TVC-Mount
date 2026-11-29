@@ -49,7 +49,7 @@ guide.
 | Flight computer | **Teensy 4.1** (600 MHz, logs to micro-SD) |
 | Gyro | **BMI088** 6-axis IMU (gyro + accelerometer) |
 | Apogee | **BMP390** barometer, plus a 4 s burnout timer as backup |
-| Recovery | 24 in ripstop chute, pushed out by a spring when an **SG90** servo drops the nose-cone string. About 5 m/s descent |
+| Recovery | 60 cm ripstop chute (sold as 24 in), pushed out by a spring when an **SG90** servo drops the nose-cone string. About 5 m/s (18 km/h) descent |
 | Battery | **2S 7.4 V 300 mAh LiPo** → Pololu 5 V 2.5 A regulator ([why](docs/battery.md)) |
 
 ![exploded](cad/rocket_exploded_3d.png)
@@ -67,21 +67,22 @@ seven bench tests check every axis and sign before a motor goes in. Details:
 
 ## Cost
 
-**≈ $338 for everything**: one motor, all electronics, gimbal hardware, airframe, recovery, filament, a LiPo charger.
-That is **≈ $298** if you already have a charger and print everything in PETG. Each further flight is ≈ $43 for a new
-single-use motor. The full priced list is in **[docs/parts_list.md](docs/parts_list.md)**.
+**≈ CA$482 for everything**: one motor, all electronics, gimbal hardware, airframe, recovery, filament, a LiPo charger.
+That is **≈ CA$425** if you already have a charger and print everything in PETG. Each further flight is ≈ CA$61 for a
+new single-use motor. Prices are in Canadian dollars, converted from US retail at 1 USD ≈ 1.42 CAD (mid-November
+2026). The full priced list is in **[docs/parts_list.md](docs/parts_list.md)**.
 
-| Group | USD |
+| Group | CAD |
 |---|---|
-| Motor (G8ST-P) | 42.99 |
-| Electronics (Teensy 4.1, BMI088, BMP390, regulator, 3 servos, 2S LiPo × 2, charger, SD, wiring) | 147.30 |
-| Gimbal hardware (bearings, pins, ball links, rod) | 28.00 |
-| Screws, screw eyes | 13.00 |
-| Airframe (BT-80, launch lug) | 14.00 |
-| Recovery (24 in chute, Kevlar, spring) | 31.00 |
-| Filament (PETG + ASA) | 40.00 |
-| Foil tape, epoxy, CA, Velcro | 22.00 |
-| **Total** | **338.29** |
+| Motor (G8ST-P) | 61.00 |
+| Electronics (Teensy 4.1, BMI088, BMP390, regulator, 3 servos, 2S LiPo × 2, charger, SD, wiring) | 209.50 |
+| Gimbal hardware (bearings, pins, ball links, rod) | 40.00 |
+| Screws, screw eyes | 18.50 |
+| Airframe (BT-80, launch lug) | 20.00 |
+| Recovery (60 cm chute, Kevlar, spring) | 44.50 |
+| Filament (PETG + ASA) | 57.00 |
+| Foil tape, epoxy, CA, Velcro | 31.50 |
+| **Total** | **482.00** |
 
 ## Documents
 
@@ -123,4 +124,5 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 - Motor data: [ThrustCurve.org, AeroTech G8ST](https://www.thrustcurve.org/motors/AeroTech/G8ST) (29 × 156 mm,
   157 g, 83 g propellant, 130 Ns, 6.6 N average, 7.9 N peak, 19.8 s)
-- Motor price: [Wildman Rocketry, G8ST-P 29 mm DMS](https://wildmanrocketry.com/products/g8st-p-29mm-dms)
+- Motor price: [Wildman Rocketry, G8ST-P 29 mm DMS](https://wildmanrocketry.com/products/g8st-p-29mm-dms) (US$42.99)
+- Exchange rate: about 1.42 CAD per USD in mid-November 2026 ([Trading Economics](https://tradingeconomics.com/canada/currency/news/601620))
