@@ -1,0 +1,41 @@
+TVC mount + rocket: CAD geometry checks (design model, not measured)
+
+1. Overlap check, assembled at zero deflection: 59 placed parts, boolean intersection of every pair,
+   tolerance 0.05 mm3. Fits are modelled line-to-line; pins in bearings, studs in holes and rods in ball-link
+   barrels touch by design and are skipped.
+   -> no interferences
+
+2. Deflection sweep: the gimbal rebuilt at every corner and edge of the ±7° square (outer ring
+   about x, inner ring about y), the servos turned to follow, the pushrods re-drawn; every moving part checked
+   against every TVC part and the body tube.
+
+   outer°  inner°   servo A°  servo B°   rod A   rod B (mm, ball to ball)   result
+      -7      -7     -13.0    +16.2    38.02   38.06                      clear
+      -7      +0     -13.0     -0.5    38.02   38.03                      clear
+      -7      +7     -13.0    -18.2    38.02   38.02                      clear
+      +0      -7      +0.0    +16.9    38.00   38.04                      clear
+      +0      +7      +0.0    -17.8    38.00   38.02                      clear
+      +7      -7     +12.3    +16.2    38.04   38.11                      clear
+      +7      +0     +12.3     -0.5    38.04   38.03                      clear
+      +7      +7     +12.3    -18.2    38.04   38.05                      clear
+   zero deflection: rod A 38.00 mm, rod B 38.00 mm. The rod length changes by the
+   amounts above because the CAD turns each servo to match the ear height only; the real servo finds its own
+   angle and the ball links take up the rest.
+
+3. Smallest clearances over the four ±7° corners (exact mesh distance; more at the firmware's 5° limit)
+   motor-mount tube to pushrod B       2.07 mm
+   motor-mount tube to pushrod A       6.33 mm
+   ball link B to body tube            1.31 mm
+   ball link A to body tube            1.34 mm
+   motor to the tube's aft edge        2.06 mm
+   clamp collar to body tube           1.82 mm
+   outer ring to frame                 0.50 mm
+   ball link B to frame                1.59 mm
+   ball link A to frame                1.84 mm
+   motor mount to outer ring           0.56 mm
+   motor mount to servo A              4.16 mm
+   motor mount to servo B              4.01 mm
+
+4. Linkage ratios (small-angle)
+   servo A: lever on the outer ring 26.9 mm / horn hole 15 mm -> servo turns 1.79° per gimbal degree
+   servo B: lever on the motor mount 26.9 mm / horn hole 11 mm -> servo turns 2.45° per gimbal degree

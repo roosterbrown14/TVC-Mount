@@ -1,0 +1,11 @@
+Mass properties from the CAD (printed parts counted as solid plastic; bought parts at their listed mass)
+
+liftoff:
+  mass 439.7 g
+  CG z = 73.9 mm above the gimbal pivot (x -0.3, y +0.8)
+  inertia about the CG: Ixx 0.00794, Iyy 0.00795, Izz 0.000160 kg m2
+
+burnout:
+  mass 356.7 g
+  CG z = 102.1 mm above the gimbal pivot (x -0.3, y +0.9)
+  inertia about the CG: Ixx 0.00626, Iyy 0.00627, Izz 0.000151 kg m2
