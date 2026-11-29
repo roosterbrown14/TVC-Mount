@@ -8,7 +8,7 @@ parameters in its `Cfg` class. [`drawings.py`](drawings.py) draws the renders. A
 | `stl/*.stl` | One watertight STL per unique part (34), each at its own origin: centred in x and y, base at z = 0 |
 | **`tvc_assembled.stl`**, **`tvc_exploded.stl`** | The TVC mount on its own: motor, gimbal, servos, linkage, servo bay. Assembled, and exploded |
 | **`rocket_assembled.stl`**, **`rocket_exploded.stl`** | The whole rocket, assembled and exploded |
-| `viewer_rocket.html`, `viewer_tvc_exploded.html` | Interactive 3-D viewers (Plotly, loads from a CDN). Click a legend entry to hide a part |
+| [`viewer_rocket.html`](viewer_rocket.html), [`viewer_tvc_exploded.html`](viewer_tvc_exploded.html) | Interactive 3-D viewers (Plotly, loads from a CDN). Click a legend entry to hide a part |
 | `bom.csv` | Every modelled part: quantity, material, mass, key dimensions, envelope, how to make it |
 | `interference.txt` | Overlap check, the ±7° deflection sweep, clearances, linkage ratios |
 | `mass_properties.txt` | Mass, CG and inertia at liftoff and burnout (used for the controller gains) |

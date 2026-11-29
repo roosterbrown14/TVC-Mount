@@ -93,6 +93,7 @@ single-use motor. The full priced list is in **[docs/parts_list.md](docs/parts_l
 | [docs/flight_software.md](docs/flight_software.md) | How the control works, the gains, **the 7 bench tests**, the pre-flight checklist |
 | [docs/safety.md](docs/safety.md) | Thrust-to-weight, certification, plugged motor, heat |
 | [cad/README.md](cad/README.md) | The CAD: coordinates, stations, checks, design choices |
+| [3-D viewer: rocket](cad/viewer_rocket.html) · [3-D viewer: exploded mount](cad/viewer_tvc_exploded.html) | Spin the models in a browser (download the file, then open it) |
 
 ## Files
 
